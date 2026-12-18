@@ -53,3 +53,10 @@ Only the maintainer releases. To release an action, set the new version in its `
 publishes the release with that section as its notes. A ruleset keeps release tags from being moved
 or deleted, so a wrong release is fixed by a new one. Why every action has tags of its own:
 [decision 0001](docs/decisions/0001-tags-per-action.md).
+
+After the next release of `read-versions`, check the pull request Dependabot opens for it in
+[NicoVIII/advent-of-code](https://github.com/NicoVIII/advent-of-code). Nobody has seen Dependabot
+handle per-action tags yet. The pull request should move both the SHA and the trailing comment to
+the new tag. If it does, file an issue in [NicoVIII/standards](https://github.com/NicoVIII/standards)
+to name `read-versions` in `repo-setup.md` § Toolchain as the step native CI reads its versions with.
+If it doesn't, follow the fallback in decision 0001. Either way, remove this paragraph afterwards.
