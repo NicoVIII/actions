@@ -1,0 +1,5 @@
+pre-commit:
+  commands:
+    check:
+      glob: "{justfile,lefthook.yml,package.json,pnpm-lock.yaml,pnpm-workspace.yaml,tsconfig.json,eslint.config.ts,.oxfmtrc.json,**/*.ts,*/action.yml,*/dist/**}"
+      run: just check

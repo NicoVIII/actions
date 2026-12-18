@@ -1,0 +1,19 @@
+{
+  "features": {
+    "ghcr.io/devcontainers/features/node:1": {
+      "version": "1.7.1",
+      "resolved": "ghcr.io/devcontainers/features/node@sha256:8c0de46939b61958041700ee89e3493f3b2e4131a06dc46b4d9423427d06e5f6",
+      "integrity": "sha256:8c0de46939b61958041700ee89e3493f3b2e4131a06dc46b4d9423427d06e5f6"
+    },
+    "ghcr.io/nicoviii/devcontainer-features/just:0.1": {
+      "version": "0.1.1",
+      "resolved": "ghcr.io/nicoviii/devcontainer-features/just@sha256:e1a0e1ceaf9a8e15bec70ccbd6d946f4388cd6963675bd9b9949a067854fe66c",
+      "integrity": "sha256:e1a0e1ceaf9a8e15bec70ccbd6d946f4388cd6963675bd9b9949a067854fe66c"
+    },
+    "ghcr.io/nicoviii/devcontainer-features/lefthook:0.1": {
+      "version": "0.1.1",
+      "resolved": "ghcr.io/nicoviii/devcontainer-features/lefthook@sha256:f020583431a7e3e15a2a5b409e0ec1cca1d564128a2034e9981382b0802bf05e",
+      "integrity": "sha256:f020583431a7e3e15a2a5b409e0ec1cca1d564128a2034e9981382b0802bf05e"
+    }
+  }
+}

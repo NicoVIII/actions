@@ -1,0 +1,7 @@
+packages:
+  - "*"
+  - "!docs"
+  - "!scripts"
+# esbuild's install script only checks that its platform binary works
+allowBuilds:
+  esbuild: false

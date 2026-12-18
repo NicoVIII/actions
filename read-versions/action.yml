@@ -1,0 +1,18 @@
+name: Read versions
+description: Read tool versions from a devcontainer.json, so CI installs what the devcontainer pins
+author: NicoVIII
+
+inputs:
+  path:
+    description: Path to the devcontainer.json to read
+    default: .devcontainer/devcontainer.json
+  read:
+    description: >-
+      One "<output>: <selector>" per line. A selector is "image" for the image's tag, "<feature>" for
+      that feature's version option, or "<feature>.<option>" for another option. Every line sets the
+      output it names, and the step fails if any selector does not resolve.
+    required: true
+
+runs:
+  using: node24
+  main: dist/index.js
