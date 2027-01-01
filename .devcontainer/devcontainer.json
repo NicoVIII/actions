@@ -3,7 +3,7 @@
   "image": "mcr.microsoft.com/devcontainers/base:3.0.14-ubuntu26.04",
   "features": {
     // Node stays on the major the actions declare in `runs.using`, so tests run on the runtime the runner gives them
-    "ghcr.io/devcontainers/features/node:1": { "version": "24.24.0", "pnpmVersion": "12.30.1" },
+    "ghcr.io/devcontainers/features/node:2": { "version": "24.24.0", "pnpmVersion": "12.30.1" },
     "ghcr.io/nicoviii/devcontainer-features/just:0.1": { "version": "1.59.0" },
     "ghcr.io/nicoviii/devcontainer-features/lefthook:0.1": { "version": "2.3.3" }
   },
