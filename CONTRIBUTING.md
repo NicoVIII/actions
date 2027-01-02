@@ -45,6 +45,10 @@ that would take a job with write access triggered by pull requests.
 The maintainer merges to `main`; anyone else opens a pull request. A change users notice adds its
 line under `Unreleased` in the action's `CHANGELOG.md`.
 
+Pull requests are accepted at the AI levels 0, R and W, but not X. The [AI
+policy](https://github.com/NicoVIII/.github/blob/main/AI_POLICY.md) says what that means and how the
+maintainer works with AI.
+
 ## Releasing
 
 Only the maintainer releases. To release an action, set the new version in its `package.json`, turn
